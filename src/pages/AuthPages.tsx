@@ -1,4 +1,5 @@
 import { AuthForm } from "@/components/AuthForm";
+import { ForgotPasswordForm, ResetPasswordForm } from "@/components/PasswordReset";
 import { usePageMeta } from "@/lib/use-page-meta";
 
 export function SignInPage() {
@@ -17,4 +18,22 @@ export function SignUpPage() {
     ogDescription: "Create an account to get fare-drop emails.",
   });
   return <AuthForm mode="signup" />;
+}
+
+export function ForgotPasswordPage() {
+  usePageMeta({
+    title: "Reset password — Flight Price Notifier",
+    description: "Request a password reset link for your Flight Price Notifier account.",
+    ogDescription: "Reset your Flight Price Notifier password.",
+  });
+  return <ForgotPasswordForm />;
+}
+
+export function ResetPasswordPage() {
+  usePageMeta({
+    title: "New password — Flight Price Notifier",
+    description: "Choose a new password for your Flight Price Notifier account.",
+    ogDescription: "Choose a new password.",
+  });
+  return <ResetPasswordForm />;
 }

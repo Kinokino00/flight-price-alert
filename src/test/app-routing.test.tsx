@@ -5,7 +5,7 @@ import { routes } from "@/App";
 
 // Match routes without rendering, so the test needs no Supabase network access.
 describe("App routing", () => {
-  it.each(["/", "/signin", "/signup", "/app"])("matches a real page for %s", (path) => {
+  it.each(["/", "/signin", "/signup", "/forgot-password", "/reset-password", "/app"])("matches a real page for %s", (path) => {
     const leaf = matchRoutes(routes, path)?.at(-1);
     expect(leaf?.route.path).toBe(path);
   });

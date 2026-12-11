@@ -40,6 +40,13 @@ export function AuthForm({ mode }: { mode: "signin" | "signup" }) {
             <span className="text-muted-foreground">Password</span>
             <input className="field" type="password" required minLength={6} autoComplete={isSignUp ? "new-password" : "current-password"} value={password} onChange={(e) => setPassword(e.target.value)} />
           </label>
+          {!isSignUp && (
+            <p className="-mt-2 text-right text-sm">
+              <Link to="/forgot-password" className="text-primary hover:underline">
+                忘記密碼？/ Forgot password?
+              </Link>
+            </p>
+          )}
           {error && <p className="text-sm text-destructive">{error}</p>}
           <button type="submit" disabled={loading} className="btn-primary w-full">
             {loading ? "…" : isSignUp ? "Sign up / 註冊" : "Sign in / 登入"}

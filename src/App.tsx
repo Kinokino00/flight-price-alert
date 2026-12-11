@@ -7,7 +7,7 @@ import { RequireAuth } from "@/components/RequireAuth";
 import { ErrorPage, NotFoundPage } from "@/pages/ErrorPages";
 import { IndexPage } from "@/pages/Index";
 import { AppPage } from "@/pages/AppPage";
-import { SignInPage, SignUpPage } from "@/pages/AuthPages";
+import { ForgotPasswordPage, ResetPasswordPage, SignInPage, SignUpPage } from "@/pages/AuthPages";
 
 function RootLayout() {
   const queryClient = useQueryClient();
@@ -30,6 +30,8 @@ export const routes: RouteObject[] = [
       { path: "/", element: <IndexPage /> },
       { path: "/signin", element: <SignInPage /> },
       { path: "/signup", element: <SignUpPage /> },
+      { path: "/forgot-password", element: <ForgotPasswordPage /> },
+      { path: "/reset-password", element: <ResetPasswordPage /> },
       {
         element: <RequireAuth />,
         children: [{ path: "/app", element: <AppPage /> }],
