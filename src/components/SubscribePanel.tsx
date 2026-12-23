@@ -52,8 +52,8 @@ export function SubscribePanel({ email }: { email: string }) {
         <BellRing className="h-5 w-5 text-primary" /> 追蹤航線 / Watch a route
       </h2>
       <p className="mt-1 text-sm text-muted-foreground">
-        設定目標價（新台幣），完成月訂閱付款後，每 30
-        分鐘檢查一次下個月的最低票價，達標就寄信通知你。可隨時取消。
+        設定目標價（新台幣），完成月訂閱付款後，每天早上 8
+        點檢查一次下個月的最低票價，達標就寄信通知你。可隨時取消。
       </p>
       {purchase === "success" && (
         <Banner tone="ok" onClose={dismiss}>
